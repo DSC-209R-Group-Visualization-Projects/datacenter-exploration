@@ -10,6 +10,10 @@
 .deck-brand { font-weight: 700; letter-spacing: -0.01em; font-size: 15px; }
 .deck-count { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; }
 .deck-play { margin-left: 0; }
+/* back to the scrolling story, the same pill as Play */
+.deck-home { font-size: 13px; font-weight: 600; color: var(--text); text-decoration: none; border: 1px solid var(--muted);
+  border-radius: 999px; padding: 5px 12px; }
+.deck-home:hover, .deck-home:focus-visible { border-color: var(--text); }
 
 /* progress along the bottom edge */
 .deck-nav { position: fixed; left: 0; right: 0; bottom: 0; height: 3px; z-index: 30; background: var(--grid); }
@@ -30,8 +34,6 @@
 .slide-wide .scorecard li { padding: 26px 28px; }
 .slide-wide .sc-verdict { font-size: clamp(22px, 2vw, 30px); }
 .slide-wide .sc-why { font-size: clamp(15px, 1.3vw, 19px); }
-.deck-end { margin: clamp(28px, 5vh, 56px) 0 0; font-size: 15px; color: var(--muted); }
-.deck-end a { color: var(--text-2); }
 
 /* chart slides: one big sentence on the left, the live chart on the right */
 .slide-chart { display: grid; grid-template-columns: minmax(300px, 0.8fr) 1.6fr; gap: clamp(24px, 4vw, 64px); align-items: center;
