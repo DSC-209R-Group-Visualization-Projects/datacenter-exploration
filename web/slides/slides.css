@@ -18,6 +18,7 @@
 /* progress along the bottom edge */
 .deck-nav { position: fixed; left: 0; right: 0; bottom: 0; height: 3px; z-index: 30; background: var(--grid); }
 .deck-bar { height: 100%; background: var(--dc); transform-origin: left; transform: scaleX(0); transition: transform .4s; }
+.deck-offscreen { position: fixed; left: -10000px; top: 0; width: 900px; height: 600px; visibility: hidden; }
 .deck-hint { position: fixed; right: clamp(20px, 4vw, 56px); bottom: 14px; margin: 0; z-index: 30; font-size: 12px; color: var(--muted); }
 
 /* title, statement and scorecard slides: content centred on the left like the black scenes */
